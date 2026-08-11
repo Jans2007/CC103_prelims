@@ -1,9 +1,6 @@
 class Profile:
-    name = str("Jansen P. Nunag")
-    age = int(18)
-    weight = int(51)
-    pounds = float(112)
+    name = ("Jansen P. Nunag")
+    age = 18
     add = ("San Francisco 2")
     fav = ("blue")
-    mode = bool(True)
-    print(f"my name is {name} and im {age}yrs old from {add} my weight is {weight}kg or {pounds:.2f}pounds and my favorite color is {fav} and my story is {mode}")
+    print(f"my name is {name} and im {age} from {add} and my favorite color is {fav}")
