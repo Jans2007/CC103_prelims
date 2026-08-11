@@ -7,4 +7,4 @@ class comparator:
     elif num1 == num2:
         print("Both are equal" ) 
     else:
-        print(f"the highest number is {num2}")
+        print(f"the highest number is {num2}") 
