@@ -1,0 +1,10 @@
+name = str("Jansen P. Nunag");
+age = int(18);
+weight = int(51);
+pounds = float(112);
+mode = bool(True)
+print(name)
+print(age)
+print(weight)
+print(f"{pounds:.2f}")
+print(mode)
